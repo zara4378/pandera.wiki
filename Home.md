@@ -7,10 +7,13 @@
 - Mark Nuppnau 
 - Jigisha Shelat 
 - Shelia Tuly 
-- Sayali More
+- Sayali More     
 
-Sprint start date: 10/22/2022 
-Sprint end date: 11/5/2022 
+
+
+
+Sprint start date: 10/22/2022   
+Sprint end date: 11/5/2022   
 Presenting: 11/9/2022
 
 Team capacity: 5 team members
