@@ -2,7 +2,7 @@
 
 11/2/2022 @ 6:00 PM
 
-**Participants: **
+**Participants:**
 - Zahra'a Hussain 
 - Mark Nuppnau 
 - Jigisha Shelat 
